@@ -7,9 +7,9 @@ Writes the funniest one line a phone would say if it could talk to
 
 import os
 
-LINE = ("Oh great, another 2 a.m. doomscroll — I've been at 4% for an "
-        "hour and you still won't plug me in, but sure, I'm the one "
-        "with the battery problem.")
+LINE = ("Oh great, another 2 a.m. doomscroll session — I've been at 4% "
+        "for an hour and you still won't plug me in, but sure, I'm the "
+        "one with the battery problem.")
 
 
 def main():
